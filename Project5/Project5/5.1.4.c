@@ -21,6 +21,7 @@ void main3() {
 	printf("組組組組組");
 	printf("AVAVAVAVAVAVAVV");
 	printf("reporepo");
+	printf("hrfhfdhdr");
 
 	int n = scanf("%d%d%d", &a, &b, &c);
 
